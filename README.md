@@ -51,9 +51,9 @@ The standalone **AI Gateway** market is estimated at **$0.88B – $2.4B** (2025�
 
 ## 🔓 Open-Source AI Model Gateways
 
-*Sorted by GitHub Stars (Descending).*
+*Sorted by GitHub_Stars (Descending).*
 
-| Project | Stars | Language / Stack | Key Features | License |
+| Project | GitHub_Stars | Language / Stack | Key Features | License |
 | :--- | :---: | :--- | :--- | :--- |
 | **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** | [![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers) | Python | Unified OpenAI-compatible proxy for 100+ LLMs, spend tracking, virtual keys, load balancing, and fallbacks. | MIT |
 | **[Kong Gateway (OSS)](https://github.com/Kong/kong)** | [![Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers) | Lua / Go | High-performance API gateway with open-source AI proxy, AI prompt decorator, and rate-limiting plugins. | Apache-2.0 |
@@ -84,3 +84,12 @@ If you found this repository helpful, please consider:
 - 📢 **Sharing** it with your team and the developer community
 
 You can also support my work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕💖.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-AI-Model-Gateway&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-AI-Model-Gateway_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-AI-Model-Gateway_growth.svg">
+  </picture>
+</a>
