@@ -66,6 +66,7 @@ The standalone **AI Gateway** market is estimated at **$0.88B â€“ $2.4B** (2025â
 | **[kgateway](https://github.com/kgateway-dev/kgateway)** | [![Stars](https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white)](https://github.com/kgateway-dev/kgateway/stargazers) | Go | Kubernetes-native API & AI gateway built on Envoy with LLM routing and token rate limiting. | Apache-2.0 |
 | **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** | [![Stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers) | Go | Open-source AI gateway built on Envoy Proxy and Kubernetes Gateway API for LLM traffic management. | Apache-2.0 |
 | **[BricksLLM](https://github.com/bricks-cloud/BricksLLM)** | [![Stars](https://img.shields.io/github/stars/bricks-cloud/BricksLLM?style=social&color=white)](https://github.com/bricks-cloud/BricksLLM/stargazers) | Go | Enterprise-grade cloud-native AI gateway with rate limiting, cost control, and PII masking. | MIT |
+| **[ai-panel](https://github.com/ai-dashboad/ai-panel)** | [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers) | Go / React | MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility and cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing. | MIT |
 
 ---
 
